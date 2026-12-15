@@ -37,10 +37,10 @@ Colour Palette
 Website Screenshots
 
 Desktop View
-images/deskscreenshot.png
+[ThreadBloom Desktop View](screenshots/deskscreenshot.png)
 
 Mobile View
-images/mobilescreenshot.png
+[ThreadBloom Mobile View](screenshots/mobilescreenshot.png)
 
 Live Website
 https://swetha-pydi-12-1.github.io/N230284-ThreadBloom/
@@ -80,6 +80,10 @@ startupsuit/
 │   ├── kerchief.jpg
 │   ├── Teddy.jpg
 │   └── flowerss.jpg
+│
+├── screenshots/
+│   ├── desktop.png
+│   └── mobile.png
 │
 └── README.md
 
