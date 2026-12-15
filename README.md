@@ -37,10 +37,10 @@ Colour Palette
 Website Screenshots
 
 Desktop View
-[ThreadBloom Desktop View](screenshots/deskscreenshot.png)
+[ThreadBloom Desktop View](Screenshots/deskscreenshot.png)
 
 Mobile View
-[ThreadBloom Mobile View](screenshots/mobilescreenshot.png)
+[ThreadBloom Mobile View](Screenshots/mobilescreenshot.png)
 
 Live Website
 https://swetha-pydi-12-1.github.io/N230284-ThreadBloom/
