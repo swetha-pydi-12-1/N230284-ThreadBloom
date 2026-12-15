@@ -184,7 +184,6 @@ body {
 
 .about-section,
 .collections-section,
-.how-section,
 .orders-section {
     background: transparent;
 }
@@ -368,66 +367,6 @@ body {
 
     .section-heading h2 {
         font-size: 30px;
-    }
-}
-
-.how-section {
-    padding: 80px 7%;
-}
-
-.steps-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.step-card {
-    text-align: center;
-    padding: 35px 25px;
-    background-color: var(--light-sandal);
-    border-radius: 12px;
-    border-bottom: 4px solid var(--caramel);
-    transition: transform 0.3s;
-}
-
-.step-card:hover {
-    transform: translateY(-6px);
-}
-
-.step-number {
-    width: 60px;
-    height: 60px;
-    margin: 0 auto 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 50%;
-    background-color: var(--brown);
-    color: var(--white);
-    font-size: 22px;
-    font-weight: bold;
-}
-
-.step-card h3 {
-    color: var(--brown);
-    font-size: 21px;
-    margin-bottom: 15px;
-}
-
-.step-card p {
-    color: var(--text-color);
-    font-size: 15px;
-    line-height: 1.7;
-}
-
-@media (max-width: 768px) {
-    .steps-container {
-        grid-template-columns: 1fr;
-    }
-
-    .step-card {
-        padding: 30px 20px;
     }
 }
 
