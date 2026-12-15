@@ -26,6 +26,19 @@ body {
     align-items: center;
     padding: 15px 6%;
     background-color: var(--light-sandal);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    background-color: var(--light-sandal);
 }
 
 .logo-container {
@@ -171,17 +184,17 @@ body {
 
 .about-section,
 .collections-section,
-.how-it-works-section,
+.how-section,
 .orders-section {
     background: transparent;
 }
+
 .about-section {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 55px;
     padding: 80px 8%;
-    background-color: var(--sandal);
 }
 
 .about-image {
@@ -273,7 +286,6 @@ body {
 
 .collections-section {
     padding: 80px 7%;
-    background-color: var(--light-sandal);
 }
 
 .section-heading {
@@ -359,11 +371,8 @@ body {
     }
 }
 
-
-
 .how-section {
     padding: 80px 7%;
-    background-color: var(--sandal);
 }
 
 .steps-container {
@@ -412,7 +421,6 @@ body {
     line-height: 1.7;
 }
 
-
 @media (max-width: 768px) {
     .steps-container {
         grid-template-columns: 1fr;
@@ -425,7 +433,6 @@ body {
 
 .orders-section {
     padding: 80px 7%;
-    background-color: var(--light-sandal);
 }
 
 .orders-container {
@@ -549,8 +556,6 @@ body {
     background-color: var(--caramel);
     color: var(--dark-brown);
 }
-
-
 
 @media (max-width: 768px) {
 
@@ -695,7 +700,6 @@ body {
     line-height: 1.6;
 }
 
-
 @media (max-width: 768px) {
 
     .contact-container {
@@ -772,8 +776,6 @@ body {
     color: var(--light-sandal);
     font-size: 14px;
 }
-
-/* RESPONSIVE FOOTER */
 
 @media (max-width: 768px) {
 
