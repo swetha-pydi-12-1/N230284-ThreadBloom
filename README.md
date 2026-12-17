@@ -50,7 +50,7 @@ Features
 -Home Section– Introduces ThreadBloom and its personalized embroidery services.
 - About Section– Explains the startup's story, services and benefits.
 - Collections Section– Showcases different embroidery products and designs.
-- How It Works Section– Explains the ordering process step by step.
+- How It Works – Explains the ordering process step by step.
 - Order Section– Allows customers to submit personalized embroidery requests through an order form.
 - Contact Section– Provides contact information and a message form.
 - Sticky Navigation– Keeps the logo and navigation links visible while scrolling.
